@@ -15,6 +15,7 @@ export default function Footer() {
                         ON M1C1A4
                     </span>
                         <div className={"flex flex-row gap-[0.5rem] mt-[0.5rem]"}>
+                            {/*todo: actually add links*/}
                             <IoLogoDiscord size={25}/>
                             <IoLogoInstagram size={25}/>
                             <IoLogoWhatsapp size={25}/>
