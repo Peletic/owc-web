@@ -11,7 +11,7 @@ export default function Navbar() {
                 <Image src={icon} alt={""} width={"40"}/>
                 <h1 className={"text-lg hover:cursor-default"}>Outdoor Walking Club</h1>
             </div>
-            <div className="flex flex-row justify-between w-[15rem] px-4">
+            <div className="flex flex-row justify-between w-[15rem] px-4 py-4">
                 <NavbarPage pageName={"Home"} href={"/"}/>
                 <NavbarPage pageName={"About"} href={"/about"}/>
                 <NavbarPage pageName={"Blog"} href={"/blog"}/>
