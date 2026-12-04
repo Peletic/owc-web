@@ -23,6 +23,11 @@ export default function Home() {
                         <ImageCarousel images={[homeBg, img1, img2, img3, img4, img5]} className={""}/>
                     </div>
                 </div>
+                <div>
+                    A registered student group at the University of Toronto
+                    The outdoor walking club organizes recreational activities throughout the year, accessible to members and non-members, current students, alumni, faculty, and staff of the University of Toronto's three campuses.
+
+                </div>
             </div>
         </div>
     );
