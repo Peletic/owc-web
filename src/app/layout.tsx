@@ -20,7 +20,10 @@ export default function RootLayout({children}: LayoutProps<"/">) {
             lang="en"
             className={`${alata.variable} h-full antialiased`}
         >
-        <body className="min-h-full flex flex-col">{children}
+        <body className="min-h-full flex flex-col justify-between">
+        <>
+            {children}
+        </>
         <Footer/>
         </body>
         </html>

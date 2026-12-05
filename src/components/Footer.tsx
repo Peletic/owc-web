@@ -3,7 +3,7 @@ import NavbarPage from "@/components/NavbarPage";
 
 export default function Footer() {
     return (
-        <div className="flex flex-row bg-foreground w-full h-[16rem] mt-[64rem] p-4 justify-evenly text-background ">
+        <div className="flex flex-row bg-foreground w-full h-[16rem] mt-[4rem] p-4 justify-evenly text-background ">
             <div className="flex flex-row justify-between w-full p-[2rem]">
                 <div className={"h-[10rem] flex flex-col gap-[0.5rem] w-fit max-w-[12rem]"}>
                     <span>Contact Us</span>
