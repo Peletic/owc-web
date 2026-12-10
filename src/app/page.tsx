@@ -24,16 +24,18 @@ export default function Home() {
                     </div>
                 </div>
                 <div className={"flex flex-row justify-between px-[4rem] py-[2rem]"}>
-                    <div className={"flex flex-col w-2/3 gap-[2rem]"}>
-                        <span className={"italic"}>A registered student group of the University of Toronto</span>
-                        <span className={"text-lg"}>The Outdoor Walking Club (OWC) organizes recreational activities throughout the year, accessible to
+                    <div className={"flex flex-col w-[48rem] gap-[2rem]"}>
+                        <div className={"flex flex-col bg-foreground/15 p-[4rem] gap-[2rem]"}>
+                            <span className={"text-lg"}>The Outdoor Walking Club (OWC) organizes recreational activities throughout the year, accessible to
                         current students, alumni, faculty, and staff of the University of Toronto.</span>
-                        <span className={"text-lg"}>We host regular nature walks each Saturday during the term at new parks and trails. Throughout the term, we also hold multi-day overnight excursions to various locales, among other, non-walk-focused outings.</span>
+                            <span className={"text-lg"}>We host regular nature walks each Saturday during the term at new parks and trails. Throughout the term, we also hold multi-day overnight excursions to various locales, among other, non-walking outings.</span>
+                            <span className={"italic"}>A registered student group of the University of Toronto</span>
+                        </div>
                     </div>
-                    <div className={"flex flex-col border w-[12rem] h-[24rem] p-[0.5rem] rounded"}>
+                    <div className={"flex flex-col bg-foreground/15 w-[24rem] h-auto p-[0.5rem]"}>
                         <div>
                             <span>
-                                Join Today
+                                Subscribe to our newsletter!
                             </span>
                         </div>
                     </div>
